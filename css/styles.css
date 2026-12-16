@@ -62,6 +62,10 @@ body {
   color: var(--color-muted);
 }
 
+.sitefooter {
+  background: var(--color-foreground);
+}
+
 /* These Bootstrap button values match the orange and gray design colors */
 .btn-primary {
   --bs-btn-color: var(--color-white);
@@ -98,3 +102,4 @@ body {
     font-size: 1rem;
   }
 }
+

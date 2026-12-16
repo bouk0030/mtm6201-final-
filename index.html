@@ -46,6 +46,123 @@
           <a class="btn btn-outline-secondary" href="menu.html">View the menu</a>
         </div>
       </section>
+
+      <!-- I used Bootstrap spacing and grid classes to organize the menu section -->
+      <!-- I used article cards to keep each menu item easy to scan -->
+      <section class="fieldssection container-fluid px-5 pb-4" id="menu">
+        <div class="sectionheading mb-4">
+          <h2 class="h4 fw-bold mb-1">Fresh from local fields</h2>
+          <p class="small text-uppercase mb-0">ON THE MENU THIS WEEK · Every dish is labelled for diet and linked to the farm that grew it. <a class="text-decoration-underline" href="menu.html">See the full menu</a></p>
+        </div>
+
+        <div class="dishgrid row g-3">
+          <article class="reviewcard col-12 col-md-6 col-lg-3">
+            <div class="border rounded p-3 bg-white bg-opacity-75 h-100">
+              <blockquote class="mb-4">The menu tells you exactly who grew what. Easy to book, and we're already coming back.</blockquote>
+              <cite class="d-block small text-muted mb-2">Google review</cite>
+              <a class="small fw-bold text-decoration-none" href="story.html">Guest review</a>
+            </div>
+          </article>
+
+          <article class="dishcard col-12 col-md-6 col-lg-3">
+            <div class="border rounded p-3 bg-white bg-opacity-75 h-100">
+              <h3 class="h6 fw-bold">Wild mushroom risotto - <span>$22</span></h3>
+              <p class="small text-muted">Arborio, aged cheese, foraged mushrooms and mushrooms from Forest Mushroom Co.</p>
+              <strong class="small">Veg · GF</strong>
+            </div>
+          </article>
+
+          <article class="dishcard col-12 col-md-6 col-lg-3">
+            <div class="border rounded p-3 bg-white bg-opacity-75 h-100">
+              <h3 class="h6 fw-bold">Roasted beet &amp; citrus - <span>$16</span></h3>
+              <p class="small text-muted">Whipped cashew, orange and pistachio over local greens. Beets from Three Oaks Farm</p>
+              <strong class="small">Vegan · GF</strong>
+            </div>
+          </article>
+
+          <article class="dishcard col-12 col-md-6 col-lg-3">
+            <div class="border rounded p-3 bg-white bg-opacity-75 h-100">
+              <h3 class="h6 fw-bold">Charred carrot bowl - <span>$18</span></h3>
+              <p class="small text-muted">Freekeh, herb tahini and pickled shallot. Carrots from Riverbend Gardens</p>
+              <strong class="small">Vegan</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- I used Bootstrap rows and columns to place booking information beside restaurant details -->
+      <!-- I used contact and address links so visitors can act on the information -->
+      <section class="bookingsection container-fluid px-5 pb-5" id="booking">
+        <div class="row g-4">
+        <article class="bookingcard col-12 col-lg-6">
+          <div class="border rounded p-4 bg-white bg-opacity-75 h-100">
+            <h2 class="h6 fw-bold text-uppercase">BOOK &amp; ORDER - Your table, your way</h2>
+            <p class="small text-muted">Reserve, order for pickup or send a gift card - all here, no third-party sites. Pick a date, time and party size under a minute. Party of 7+? Ask about private events. Takeout &amp; delivery: Order ahead for pickup or local delivery. Gift cards: Send a seasonal dinner for two, by email.</p>
+            <div class="bookinglinks d-flex flex-column">
+              <a class="small fw-bold text-decoration-none" href="#booking">Reserve a table · Find a table ·</a>
+              <a class="small fw-bold text-decoration-none" href="menu.html">Start an order · Buy a gift card</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="detailscard col-12 col-lg-6" id="visit">
+          <div class="border rounded p-4 bg-white bg-opacity-75 h-100 row g-3">
+            <div class="col-12 col-sm-4">
+              <h3 class="small fw-bold">Open today</h3>
+              <p class="small text-muted mb-1">11:00–22:00</p>
+              <strong class="small">All hours</strong>
+            </div>
+            <div class="col-12 col-sm-4">
+              <h3 class="small fw-bold">Find us</h3>
+              <p class="small text-muted mb-1">123 Garden Street</p>
+              <strong class="small">Directions</strong>
+            </div>
+            <div class="col-12 col-sm-4">
+              <h3 class="small fw-bold">Call us</h3>
+              <a class="small text-muted text-decoration-none" href="tel:+15550142290">(555) 014-2290</a>
+              <strong class="d-block small">Call now</strong>
+            </div>
+          </div>
+        </article>
+        </div>
+      </section>
     </main>
+
+    <!-- I used a four-column footer grid to organize the brand, visit, explore, and signup areas -->
+    <!-- I used a newsletter form to let visitors join the seasonal email list -->
+    <footer class="sitefooter px-4 px-md-5 py-4 text-white">
+      <div class="footergrid row g-4">
+        <div class="footerbrand col-12 col-sm-6 col-lg-3">
+          <h2 class="h6 fw-bold mb-3">Plant Palette</h2>
+          <p class="small mb-0">Seasonal, plant-forward cooking<br>from farms we know by name.</p>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <h2 class="h6 fw-bold text-uppercase mb-3">VISIT</h2>
+          <p class="small mb-2">Tue–Sun · 11:00–22:00<br>Closed Mondays</p>
+          <p class="small mb-1">123 Garden Street<br>(555) 014-2290</p>
+          <a class="small text-white text-decoration-none" href="#visit">Get directions</a>
+        </div>
+        <nav class="col-12 col-sm-6 col-lg-3" aria-label="Footer navigation">
+          <h2 class="h6 fw-bold text-uppercase mb-3">EXPLORE</h2>
+          <div class="d-flex flex-column">
+            <a class="small text-white text-decoration-none mb-1" href="menu.html">Menu</a>
+            <a class="small text-white text-decoration-none mb-1" href="#booking">Book &amp; Order</a>
+            <a class="small text-white text-decoration-none mb-1" href="story.html">Our Story</a>
+            <a class="small text-white text-decoration-none mb-1" href="#visit">Visit &amp; Carers</a>
+            <a class="small text-white text-decoration-none" href="#">Gift cards</a>
+          </div>
+        </nav>
+        <div class="newsletter col-12 col-sm-6 col-lg-3">
+          <h2 class="h6 fw-bold text-uppercase mb-3">STAY IN SEASON</h2>
+          <p class="small">Monthly harvest notes and new dishes. No spam.</p>
+          <form class="d-flex flex-column align-items-start gap-2">
+            <label class="visually-hidden" for="email">Email address</label>
+            <input class="form-control form-control-sm" id="email" type="email" placeholder="Email address">
+            <button class="btn btn-primary btn-sm" type="submit">Sign up</button>
+          </form>
+        </div>
+      </div>
+      <div class="footerbottom small mt-4 pt-3">© 2026 Plant Palette <span class="ms-3">Privacy · Accessibility · Careers</span></div>
+    </footer>
   </body>
 </html>
